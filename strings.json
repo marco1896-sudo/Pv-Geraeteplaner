@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PV Smart Start – Grundkonfiguration",
+        "description": "Wähle die PV-Sensoren aus deiner Home-Assistant-Installation.",
+        "data": {
+          "forecast_sensors": "PV-Prognose-Sensor(en)",
+          "power_sensor": "Aktuelle PV-Leistung (optional)",
+          "consumption_sensor": "Hausverbrauch (optional)",
+          "grid_sensor": "Netzbezug/Einspeisung (optional)",
+          "battery_soc_sensor": "Batterie-SOC (optional)",
+          "planning_days": "Planungshorizont (Tage)",
+          "time_step": "Zeitschritt (Minuten)",
+          "scan_interval": "Aktualisierungsintervall (Minuten)"
+        }
+      },
+      "devices": {
+        "title": "Geräte & Programme",
+        "description": "Füge Geräte und ihre Programme hinzu (als JSON-Liste).",
+        "data": {
+          "devices": "Gerätekonfiguration (JSON)"
+        }
+      }
+    },
+    "error": {
+      "no_forecast_sensor": "Mindestens ein PV-Prognose-Sensor ist erforderlich.",
+      "invalid_devices_json": "Ungültiges JSON in der Gerätekonfiguration.",
+      "cannot_connect": "Verbindung fehlgeschlagen.",
+      "unknown": "Unbekannter Fehler."
+    },
+    "abort": {
+      "already_configured": "PV Smart Start ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "PV Smart Start – Einstellungen",
+        "data": {
+          "forecast_sensors": "PV-Prognose-Sensor(en)",
+          "power_sensor": "Aktuelle PV-Leistung (optional)",
+          "consumption_sensor": "Hausverbrauch (optional)",
+          "grid_sensor": "Netzbezug/Einspeisung (optional)",
+          "battery_soc_sensor": "Batterie-SOC (optional)",
+          "planning_days": "Planungshorizont (Tage)",
+          "time_step": "Zeitschritt (Minuten)",
+          "scan_interval": "Aktualisierungsintervall (Minuten)"
+        }
+      },
+      "devices": {
+        "title": "Geräte & Programme",
+        "data": {
+          "devices": "Gerätekonfiguration (JSON)"
+        }
+      }
+    }
+  }
+}
